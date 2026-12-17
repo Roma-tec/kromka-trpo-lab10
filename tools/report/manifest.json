@@ -1,0 +1,216 @@
+{
+  "docs": [
+    [
+      "docs/00-full-report.md",
+      "Введение и содержание"
+    ],
+    [
+      "docs/01-tech-spec.md",
+      "Техническое задание"
+    ],
+    [
+      "docs/02-research.md",
+      "Исследование и анализ аналогов"
+    ],
+    [
+      "docs/03-user-scenarios.md",
+      "Пользовательские сценарии"
+    ],
+    [
+      "docs/04-ia-userflow.md",
+      "Информационная архитектура"
+    ],
+    [
+      "docs/05-prototyping.md",
+      "Черновые и уточнённые макеты"
+    ],
+    [
+      "docs/06-style-moodboard.md",
+      "Стилистика и UI-kit"
+    ],
+    [
+      "docs/07-screens.md",
+      "Итоговые экраны"
+    ],
+    [
+      "docs/08-motion.md",
+      "Анимация"
+    ],
+    [
+      "docs/09-handoff.md",
+      "Передача разработчикам"
+    ],
+    [
+      "docs/10-report-and-delivery.md",
+      "Проверка и сдача"
+    ]
+  ],
+  "mood": [
+    [
+      "design/export/ui-kits/Moodboard.svg",
+      "Референсы и принципы оформления"
+    ]
+  ],
+  "kits": [
+    [
+      "design/export/ui-kits/UI_Kit_Light.svg",
+      "Светлый UI-kit"
+    ],
+    [
+      "design/export/ui-kits/UI_Kit_Dark.svg",
+      "Тёмный UI-kit"
+    ]
+  ],
+  "wire": [
+    [
+      "design/export/prototypes/WF_S01_Register_LoFi.svg",
+      "S01 · Регистрация · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S02_Home_LoFi.svg",
+      "S02 · Главная · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S03_Create_LoFi.svg",
+      "S03 · Настройка холста · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_Editor_LoFi.svg",
+      "S04 · Редактор · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S05_Library_LoFi.svg",
+      "S05 · Библиотека ресурсов · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S06_TemplateGallery_LoFi.svg",
+      "S06 · Галерея шаблонов · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S07_ProjectHistory_LoFi.svg",
+      "S07 · История файла · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Export_LoFi.svg",
+      "S08 · Экспорт · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S09_Preferences_LoFi.svg",
+      "S09 · Настройки · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S01_Register_HiFi.svg",
+      "S01 · Регистрация · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_Editor_HiFi.svg",
+      "S04 · Редактор · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Export_HiFi.svg",
+      "S08 · Экспорт · HiFi"
+    ]
+  ],
+  "diagrams": [
+    [
+      "design/diagrams/UML_Use_Case.svg",
+      "Диаграмма вариантов использования"
+    ],
+    [
+      "design/diagrams/User_Flow_Map_A4.svg",
+      "Общий User Flow · A4"
+    ],
+    [
+      "design/diagrams/UF01_First_Poster.svg",
+      "Первый плакат"
+    ],
+    [
+      "design/diagrams/UF02_Template_Library.svg",
+      "Шаблон и библиотека"
+    ],
+    [
+      "design/diagrams/UF03_Export.svg",
+      "Экспорт"
+    ],
+    [
+      "design/diagrams/UF04_History.svg",
+      "Восстановление версии"
+    ]
+  ],
+  "light": [
+    [
+      "design/export/screens/S01_Register_Light.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Home_Light.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_Create_Light.svg",
+      "S03 · Настройка холста"
+    ],
+    [
+      "design/export/screens/S04_Editor_Light.svg",
+      "S04 · Редактор"
+    ],
+    [
+      "design/export/screens/S05_Library_Light.svg",
+      "S05 · Библиотека ресурсов"
+    ],
+    [
+      "design/export/screens/S06_TemplateGallery_Light.svg",
+      "S06 · Галерея шаблонов"
+    ],
+    [
+      "design/export/screens/S07_ProjectHistory_Light.svg",
+      "S07 · История файла"
+    ],
+    [
+      "design/export/screens/S08_Export_Light.svg",
+      "S08 · Экспорт"
+    ],
+    [
+      "design/export/screens/S09_Preferences_Light.svg",
+      "S09 · Настройки"
+    ]
+  ],
+  "dark": [
+    [
+      "design/export/screens/S01_Register_Dark.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Home_Dark.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_Create_Dark.svg",
+      "S03 · Настройка холста"
+    ],
+    [
+      "design/export/screens/S04_Editor_Dark.svg",
+      "S04 · Редактор"
+    ],
+    [
+      "design/export/screens/S05_Library_Dark.svg",
+      "S05 · Библиотека ресурсов"
+    ],
+    [
+      "design/export/screens/S06_TemplateGallery_Dark.svg",
+      "S06 · Галерея шаблонов"
+    ],
+    [
+      "design/export/screens/S07_ProjectHistory_Dark.svg",
+      "S07 · История файла"
+    ],
+    [
+      "design/export/screens/S08_Export_Dark.svg",
+      "S08 · Экспорт"
+    ],
+    [
+      "design/export/screens/S09_Preferences_Dark.svg",
+      "S09 · Настройки"
+    ]
+  ]
+}
