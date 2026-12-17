@@ -1,0 +1,10 @@
+req_id;use_case;flow;screen_id;test_id
+R01;UC01;UF01;S01_Register;QA01
+R02;UC01;UF01;S02_Home;QA01
+R03;UC01;UF01;S03_Create;QA01
+R04;UC01;UF01;S04_Editor;QA01
+R05;UC02;UF02;S05_Library;QA02
+R06;UC02;UF02;S06_TemplateGallery;QA02
+R07;UC04;UF04;S07_ProjectHistory;QA04
+R08;UC03;UF03;S08_Export;QA03
+R09;UC05;;S09_Preferences;QA05

@@ -1,0 +1,10 @@
+screen_id;title;ui_size;primary_theme;alternate_theme
+S01_Register;Регистрация;1440x900;design/export/screens/S01_Register_Light.svg;design/export/screens/S01_Register_Dark.svg
+S02_Home;Главная;1440x900;design/export/screens/S02_Home_Light.svg;design/export/screens/S02_Home_Dark.svg
+S03_Create;Настройка холста;1440x900;design/export/screens/S03_Create_Light.svg;design/export/screens/S03_Create_Dark.svg
+S04_Editor;Редактор;1440x900;design/export/screens/S04_Editor_Light.svg;design/export/screens/S04_Editor_Dark.svg
+S05_Library;Библиотека;1440x900;design/export/screens/S05_Library_Light.svg;design/export/screens/S05_Library_Dark.svg
+S06_TemplateGallery;Галерея;1440x900;design/export/screens/S06_TemplateGallery_Light.svg;design/export/screens/S06_TemplateGallery_Dark.svg
+S07_ProjectHistory;История;1440x900;design/export/screens/S07_ProjectHistory_Light.svg;design/export/screens/S07_ProjectHistory_Dark.svg
+S08_Export;Экспорт;1440x900;design/export/screens/S08_Export_Light.svg;design/export/screens/S08_Export_Dark.svg
+S09_Preferences;Настройки;1440x900;design/export/screens/S09_Preferences_Light.svg;design/export/screens/S09_Preferences_Dark.svg

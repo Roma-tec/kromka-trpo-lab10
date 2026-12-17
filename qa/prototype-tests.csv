@@ -1,0 +1,6 @@
+test_id;case;path;expected;scope
+QA01;Первая афиша;S01_Register > S02_Home > S03_Create > S04_Editor;открывается редактор;см. figma/README.md
+QA02;Шаблон и библиотека;S02_Home > S06_TemplateGallery > S04_Editor > S05_Library > S04_Editor;возврат к выбранной афише;см. figma/README.md
+QA03;Экспорт;S04_Editor > S08_Export > S04_Editor;форматы видны и есть возврат;см. figma/README.md
+QA04;История;S04_Editor > S07_ProjectHistory > S04_Editor;путь к рабочему состоянию;см. figma/README.md
+QA05;Темы и настройки;S02_Home > S09_Preferences > S02_Home;навигация одинакова;см. figma/README.md
