@@ -6,3 +6,6 @@ Thumbs.db
 ~$*
 *.bundle
 *PRIVATE*
+design/.render-cache/
+tools/report/build/
+__pycache__/
