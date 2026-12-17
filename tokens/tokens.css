@@ -1,0 +1,23 @@
+:root {
+  --k-background: #F2EFE9;
+  --k-surface: #FBF9F4;
+  --k-text: #242322;
+  --k-secondary: #55524D;
+  --k-border: #D5CEC2;
+  --k-accent: #BA462B;
+  --k-button: #A63320;
+  --k-on-button: #FFFFFF;
+  --k-active: #F7E4DC;
+}
+
+[data-theme="dark"] {
+  --k-background: #191A19;
+  --k-surface: #232421;
+  --k-text: #F2EDE1;
+  --k-secondary: #C3BBAB;
+  --k-border: #45453E;
+  --k-accent: #FF906C;
+  --k-button: #F58563;
+  --k-on-button: #251710;
+  --k-active: #49312A;
+}

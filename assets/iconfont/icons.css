@@ -1,0 +1,14 @@
+@font-face { font-family: KromkaSymbols; src: url("KromkaSymbols.woff") format("woff"); font-style: normal; font-display: block; }
+.ks { font-family: KromkaSymbols; font-style: normal; }
+.ks-home::before { content: "\e900"; }
+.ks-create::before { content: "\e901"; }
+.ks-editor::before { content: "\e902"; }
+.ks-library::before { content: "\e903"; }
+.ks-templates::before { content: "\e904"; }
+.ks-history::before { content: "\e905"; }
+.ks-export::before { content: "\e906"; }
+.ks-settings::before { content: "\e907"; }
+.ks-arrow::before { content: "\e908"; }
+.ks-close::before { content: "\e909"; }
+.ks-check::before { content: "\e90a"; }
+.ks-appearance::before { content: "\e90b"; }

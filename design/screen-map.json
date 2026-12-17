@@ -1,0 +1,265 @@
+{
+  "frame": {
+    "width": 1440,
+    "height": 900
+  },
+  "themes": [
+    "Light",
+    "Dark"
+  ],
+  "commonNavigation": [
+    {
+      "x": 24,
+      "y": 185,
+      "w": 182,
+      "h": 42,
+      "target": "S02",
+      "name": "Проекты"
+    },
+    {
+      "x": 24,
+      "y": 233,
+      "w": 182,
+      "h": 42,
+      "target": "S03",
+      "name": "Новый холст"
+    },
+    {
+      "x": 24,
+      "y": 281,
+      "w": 182,
+      "h": 42,
+      "target": "S04",
+      "name": "Редактор"
+    },
+    {
+      "x": 24,
+      "y": 329,
+      "w": 182,
+      "h": 42,
+      "target": "S05",
+      "name": "Ассеты"
+    },
+    {
+      "x": 24,
+      "y": 377,
+      "w": 182,
+      "h": 42,
+      "target": "S06",
+      "name": "Шаблоны"
+    },
+    {
+      "x": 24,
+      "y": 425,
+      "w": 182,
+      "h": 42,
+      "target": "S07",
+      "name": "История"
+    },
+    {
+      "x": 24,
+      "y": 473,
+      "w": 182,
+      "h": 42,
+      "target": "S08",
+      "name": "Экспорт"
+    },
+    {
+      "x": 24,
+      "y": 824,
+      "w": 182,
+      "h": 44,
+      "target": "S09",
+      "name": "Настройки"
+    }
+  ],
+  "themeSwitch": {
+    "x": 1308,
+    "y": 16,
+    "w": 40,
+    "h": 38,
+    "target": "same-screen-other-theme"
+  },
+  "screens": [
+    {
+      "id": "S01",
+      "slug": "Register",
+      "title": "Регистрация",
+      "path": "design/export/screens/S01_Register_{theme}.svg",
+      "actions": [
+        {
+          "x": 884,
+          "y": 623,
+          "w": 380,
+          "h": 48,
+          "target": "S02",
+          "name": "Создать профиль",
+          "action": "NODE"
+        },
+        {
+          "x": 884,
+          "y": 698,
+          "w": 380,
+          "h": 38,
+          "target": "S02",
+          "name": "Войти в демо",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "slug": "Home",
+      "title": "Проекты",
+      "path": "design/export/screens/S02_Home_{theme}.svg",
+      "actions": [
+        {
+          "x": 1212,
+          "y": 104,
+          "w": 180,
+          "h": 46,
+          "target": "S03",
+          "name": "Новый холст",
+          "action": "NODE"
+        },
+        {
+          "x": 299,
+          "y": 403,
+          "w": 184,
+          "h": 40,
+          "target": "S04",
+          "name": "Открыть холст",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "slug": "Create",
+      "title": "Новый холст",
+      "path": "design/export/screens/S03_Create_{theme}.svg",
+      "actions": [
+        {
+          "x": 1180,
+          "y": 768,
+          "w": 212,
+          "h": 48,
+          "target": "S04",
+          "name": "Создать холст",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "slug": "Editor",
+      "title": "Редактор",
+      "path": "design/export/screens/S04_Editor_{theme}.svg",
+      "actions": [
+        {
+          "x": 1212,
+          "y": 104,
+          "w": 180,
+          "h": 46,
+          "target": "S08",
+          "name": "Экспорт",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "slug": "Library",
+      "title": "Ассеты",
+      "path": "design/export/screens/S05_Library_{theme}.svg",
+      "actions": [
+        {
+          "x": 275,
+          "y": 460,
+          "w": 310,
+          "h": 46,
+          "target": "S04",
+          "name": "Добавить на холст",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "slug": "TemplateGallery",
+      "title": "Шаблоны",
+      "path": "design/export/screens/S06_TemplateGallery_{theme}.svg",
+      "actions": [
+        {
+          "x": 275,
+          "y": 460,
+          "w": 310,
+          "h": 46,
+          "target": "S04",
+          "name": "Использовать шаблон",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "slug": "ProjectHistory",
+      "title": "История",
+      "path": "design/export/screens/S07_ProjectHistory_{theme}.svg",
+      "actions": [
+        {
+          "x": 1172,
+          "y": 272,
+          "w": 205,
+          "h": 44,
+          "target": "S04",
+          "name": "Назад в редактор",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "slug": "Export",
+      "title": "Экспорт",
+      "path": "design/export/screens/S08_Export_{theme}.svg",
+      "actions": [
+        {
+          "x": 1172,
+          "y": 752,
+          "w": 204,
+          "h": 48,
+          "target": "ExportSuccess",
+          "name": "Экспортировать",
+          "action": "OVERLAY"
+        },
+        {
+          "x": 1000,
+          "y": 752,
+          "w": 152,
+          "h": 48,
+          "target": "S04",
+          "name": "Назад",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "slug": "Preferences",
+      "title": "Настройки",
+      "path": "design/export/screens/S09_Preferences_{theme}.svg",
+      "actions": [
+        {
+          "x": 1172,
+          "y": 752,
+          "w": 204,
+          "h": 48,
+          "target": "S02",
+          "name": "Сохранить",
+          "action": "NODE"
+        }
+      ]
+    }
+  ]
+}
